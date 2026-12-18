@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-11-26",
+  "lastUpdated": "2026-12-07",
   "templates": [
     {
       "id": "direct-download",
@@ -12,19 +12,7 @@
       "runtimeRequired": true,
       "metadataPath": "templates/direct-download/template.json",
       "version": "1.0.0",
-      "author": "Template Library"
-    },
-    {
-      "id": "movie-downloader",
-      "name": "Movie & Series Vault",
-      "description": "Download movies or web-series .zip/.rar archives, optionally encrypt filenames & video into a zero-knowledge Drive vault",
-      "category": "Media & Privacy",
-      "icon": "movie",
-      "executionType": "colab",
-      "runtimeRequired": true,
-      "metadataPath": "templates/movie-downloader/template.json",
-      "version": "1.0.0",
-      "author": "Template Library"
+      "author": "Colab Official Addons"
     },
     {
       "id": "ai-chat",
@@ -36,7 +24,55 @@
       "runtimeRequired": true,
       "metadataPath": "templates/ai-chat/template.json",
       "version": "1.0.0",
-      "author": "Template Library"
+      "author": "Colab Official Addons"
+    },
+    {
+      "id": "hf-dataset-pull",
+      "name": "HuggingFace Pull",
+      "description": "Download HuggingFace models or datasets directly to Google Drive on Colab.",
+      "category": "AI & ML",
+      "icon": "download",
+      "executionType": "colab",
+      "runtimeRequired": true,
+      "metadataPath": "templates/hf-dataset-pull/template.json",
+      "version": "1.0.0",
+      "author": "Colab Official Addons"
+    },
+    {
+      "id": "whisper-transcribe",
+      "name": "Whisper Transcriber",
+      "description": "Transcribe audio or lecture URLs on Colab GPU/CPU into clean .txt & .srt files in Drive.",
+      "category": "AI & Audio",
+      "icon": "audio",
+      "executionType": "colab",
+      "runtimeRequired": true,
+      "metadataPath": "templates/whisper-transcribe/template.json",
+      "version": "1.0.0",
+      "author": "Colab Official Addons"
+    },
+    {
+      "id": "python-snippet-runner",
+      "name": "Python Quick Runner",
+      "description": "Run Python, PyTorch, or data-science snippets on Colab and view live output.",
+      "category": "Compute",
+      "icon": "code",
+      "executionType": "colab",
+      "runtimeRequired": true,
+      "metadataPath": "templates/python-snippet-runner/template.json",
+      "version": "1.0.0",
+      "author": "Colab Official Addons"
+    },
+    {
+      "id": "pdf-ocr-summarize",
+      "name": "PDF Text Extractor",
+      "description": "Extract clean Markdown or plain text from PDF research papers or URLs to Drive.",
+      "category": "Research",
+      "icon": "document",
+      "executionType": "colab",
+      "runtimeRequired": true,
+      "metadataPath": "templates/pdf-ocr-summarize/template.json",
+      "version": "1.0.0",
+      "author": "Colab Official Addons"
     }
   ]
 }

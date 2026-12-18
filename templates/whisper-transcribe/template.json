@@ -1,0 +1,47 @@
+{
+  "id": "whisper-transcribe",
+  "name": "Whisper Transcriber",
+  "description": "Transcribe lectures, podcasts, or audio/video URLs on Colab GPU/CPU using Whisper and save .txt + .srt transcripts to Drive.",
+  "version": "1.0.0",
+  "category": "AI & Audio",
+  "icon": "audio",
+  "executionType": "colab",
+  "runtimeRequired": true,
+  "inputs": [
+    {
+      "id": "url",
+      "label": "Audio / Media URL",
+      "type": "url",
+      "required": true,
+      "placeholder": "https://example.com/lecture.mp3"
+    },
+    {
+      "id": "model_size",
+      "label": "Whisper Model Size",
+      "type": "select",
+      "required": false,
+      "default": "base",
+      "options": ["tiny", "base", "small", "medium", "large-v3"]
+    },
+    {
+      "id": "language",
+      "label": "Spoken Language",
+      "type": "text",
+      "required": false,
+      "default": "auto",
+      "presets": ["auto", "en", "hi", "es", "ja", "fr"]
+    },
+    {
+      "id": "destination",
+      "label": "Google Drive Folder",
+      "type": "text",
+      "required": false,
+      "default": "/MyDrive/Transcripts",
+      "presets": ["/MyDrive/Transcripts", "/MyDrive/Documents"]
+    }
+  ],
+  "outputs": [
+    { "id": "transcript", "label": "Transcript", "type": "text" }
+  ],
+  "controls": { "pausable": false, "resumable": false, "cancellable": true }
+}

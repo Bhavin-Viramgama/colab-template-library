@@ -1,0 +1,47 @@
+{
+  "id": "pdf-ocr-summarize",
+  "name": "PDF Text Extractor",
+  "description": "Download a PDF paper or document and extract clean Markdown or plain text into your Google Drive.",
+  "version": "1.0.0",
+  "category": "Research",
+  "icon": "document",
+  "executionType": "colab",
+  "runtimeRequired": true,
+  "inputs": [
+    {
+      "id": "url",
+      "label": "PDF URL",
+      "type": "url",
+      "required": true,
+      "placeholder": "https://arxiv.org/pdf/1706.03762.pdf",
+      "presets": ["https://arxiv.org/pdf/1706.03762.pdf"]
+    },
+    {
+      "id": "output_format",
+      "label": "Output Format",
+      "type": "select",
+      "required": false,
+      "default": "txt",
+      "options": ["txt", "md"]
+    },
+    {
+      "id": "filename",
+      "label": "Output Filename (Optional)",
+      "type": "text",
+      "required": false,
+      "placeholder": "extracted.txt"
+    },
+    {
+      "id": "destination",
+      "label": "Google Drive Folder",
+      "type": "text",
+      "required": false,
+      "default": "/MyDrive/Documents",
+      "presets": ["/MyDrive/Documents", "/MyDrive/Research"]
+    }
+  ],
+  "outputs": [
+    { "id": "text", "label": "Extracted Preview", "type": "text" }
+  ],
+  "controls": { "pausable": false, "resumable": false, "cancellable": true }
+}

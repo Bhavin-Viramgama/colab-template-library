@@ -1,0 +1,48 @@
+{
+  "id": "hf-dataset-pull",
+  "name": "HuggingFace Pull",
+  "description": "Download any public HuggingFace model, dataset, or space repository directly to Google Drive using Colab.",
+  "version": "1.0.0",
+  "category": "AI & ML",
+  "icon": "download",
+  "executionType": "colab",
+  "runtimeRequired": true,
+  "scriptPath": "templates/hf-dataset-pull/run.py",
+  "inputs": [
+    {
+      "id": "repo_id",
+      "label": "HuggingFace Repo ID",
+      "type": "text",
+      "required": true,
+      "placeholder": "owner/repo (e.g. Qwen/Qwen2.5-3B-Instruct)",
+      "presets": ["Qwen/Qwen2.5-3B-Instruct", "openai/whisper-large-v3", "squad"]
+    },
+    {
+      "id": "repo_type",
+      "label": "Repository Type",
+      "type": "select",
+      "required": false,
+      "default": "model",
+      "options": ["model", "dataset", "space"]
+    },
+    {
+      "id": "filename",
+      "label": "Specific File (Optional)",
+      "type": "text",
+      "required": false,
+      "placeholder": "Leave blank to zip full snapshot"
+    },
+    {
+      "id": "destination",
+      "label": "Google Drive Folder",
+      "type": "text",
+      "required": false,
+      "default": "/MyDrive/HuggingFace",
+      "presets": ["/MyDrive/HuggingFace", "/MyDrive/Models", "/MyDrive/Datasets"]
+    }
+  ],
+  "outputs": [
+    { "id": "status", "label": "Result", "type": "text" }
+  ],
+  "controls": { "pausable": false, "resumable": false, "cancellable": true }
+}

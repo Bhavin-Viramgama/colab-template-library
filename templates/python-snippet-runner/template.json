@@ -1,0 +1,31 @@
+{
+  "id": "python-snippet-runner",
+  "name": "Python Quick Runner",
+  "description": "Execute interactive Python, PyTorch, or pandas code snippets on your Colab VM.",
+  "version": "1.0.0",
+  "category": "Compute",
+  "icon": "code",
+  "executionType": "colab",
+  "runtimeRequired": true,
+  "inputs": [
+    {
+      "id": "pip_packages",
+      "label": "Extra Pip Packages (Optional)",
+      "type": "text",
+      "required": false,
+      "placeholder": "e.g. numpy pandas",
+      "presets": ["numpy pandas", "torch transformers", "matplotlib pillow"]
+    },
+    {
+      "id": "code",
+      "label": "Python Code",
+      "type": "code",
+      "required": true,
+      "default": "import torch, platform\nprint('Python:', platform.python_version())\nprint('CUDA available:', torch.cuda.is_available())"
+    }
+  ],
+  "outputs": [
+    { "id": "stdout", "label": "Output", "type": "text" }
+  ],
+  "controls": { "pausable": false, "resumable": false, "cancellable": true }
+}
