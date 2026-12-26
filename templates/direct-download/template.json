@@ -29,6 +29,15 @@
       "description": "Custom filename for the downloaded file (optional)"
     },
     {
+      "id": "save_target",
+      "label": "Save Location",
+      "type": "select",
+      "required": false,
+      "default": "Google Drive",
+      "options": ["Google Drive", "Phone Storage (Direct via Colab)"],
+      "description": "Upload to Google Drive or download directly to your phone via Colab."
+    },
+    {
       "id": "destination",
       "label": "Destination Folder",
       "type": "text",
